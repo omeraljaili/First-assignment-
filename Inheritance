@@ -1,0 +1,94 @@
+
+interface Pet {
+    void play();
+}
+
+interface Guard {
+    void protect();
+}
+
+class Animal {
+    String name = "Animal";
+
+    void eat() {
+        System.out.println("Animal is eating");
+    }
+
+    void sound() {
+        System.out.println("Animal makes a sound");
+    }
+}
+
+class Dog extends Animal implements Pet, Guard {
+
+    void bark() {
+        System.out.println("Dog is barking");
+    }
+
+    @Override
+    void sound() {
+        super.sound();
+        System.out.println("Dog barks");
+    }
+
+    @Override
+    public void play() {
+        System.out.println("Dog likes playing");
+    }
+
+    @Override
+    public void protect() {
+        System.out.println("Dog protects the house");
+    }
+}
+
+class Puppy extends Dog {
+    void weep() {
+        System.out.println("Puppy is crying");
+    }
+}
+
+class Cat extends Animal {
+    void meow() {
+        System.out.println("Cat is meowing");
+    }
+
+    @Override
+    void sound() {
+        System.out.println("Cat says meow");
+    }
+}
+
+class Main {
+    public static void main(String[] args) {
+
+        Dog dog = new Dog();
+
+        System.out.println("DOG:");
+        dog.eat();
+        dog.sound();
+        dog.bark();
+        dog.play();
+        dog.protect();
+
+        System.out.println();
+
+        Puppy puppy = new Puppy();
+
+        System.out.println("PUPPY:");
+        puppy.eat();
+        puppy.bark();
+        puppy.weep();
+
+        System.out.println();
+
+        Cat cat = new Cat();
+
+        System.out.println("CAT:");
+        cat.eat();
+        cat.sound();
+        cat.meow();
+    }
+}TV
+
+
