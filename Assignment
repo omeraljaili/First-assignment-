@@ -1,0 +1,32 @@
+public class Main {
+
+    public static void main(String[] args) {
+
+        // Q9: Print numbers from 1 to 10
+        System.out.println("Numbers from 1 to 10:");
+
+        for (int i = 1; i <= 10; i++) {
+            System.out.print(i + " ");
+        }
+
+        System.out.println("\n");
+
+        // Q10: Print numbers from 10 to 1
+        System.out.println("Numbers from 10 to 1:");
+
+        for (int i = 10; i >= 1; i--) {
+            System.out.print(i + " ");
+        }
+
+        System.out.println("\n");
+
+        // Q11: Print even numbers from 2 to 20
+        System.out.println("Even numbers from 2 to 20:");
+
+        for (int i = 2; i <= 20; i += 2) {
+            System.out.print(i + " ");
+        }
+
+
+    }
+}
